@@ -1,0 +1,54 @@
+{
+  "데이터명": "공정 파라미터 최적화 시뮬레이션",
+  "행수": 2000,
+  "단위": "한 행이 한 번의 제조 조건과 그 결과입니다",
+  "출처": {
+    "생산이력": 1400,
+    "실험계획": 600
+  },
+  "파라미터": {
+    "binder_pct": "결합액 비율 (%)",
+    "impeller_rpm": "고전단 조립기 임펠러 속도 (rpm)",
+    "dry_inlet_temp_c": "유동층 건조 흡입 온도 (도)",
+    "dry_time_min": "건조 시간 (분)",
+    "blend_time_min": "최종 혼합 시간 (분)",
+    "lubricant_pct": "스테아르산마그네슘 비율 (%)",
+    "compression_force_kn": "타정압 (kN)",
+    "turret_speed_rpm": "타정기 터릿 속도 (rpm)"
+  },
+  "중간특성": {
+    "granule_moisture_pct": "과립 수분 (%)",
+    "granule_d50_um": "과립 입도 D50 (마이크로미터)"
+  },
+  "품질특성": {
+    "hardness_n": "경도 (N)",
+    "disintegration_min": "붕해 시간 (분)",
+    "friability_pct": "마손도 (%)",
+    "content_rsd_pct": "함량균일성 RSD (%)",
+    "defect_rate_pct": "외관 결함률 (%)",
+    "yield_pct": "수율 (%)"
+  },
+  "규격": {
+    "hardness_n": {
+      "하한": 80.0,
+      "상한": 140.0
+    },
+    "disintegration_min": {
+      "상한": 12.0,
+      "비고": "약전 15분보다 좁게 잡은 사내 기준"
+    },
+    "friability_pct": {
+      "상한": 0.8
+    },
+    "content_rsd_pct": {
+      "상한": 2.0
+    },
+    "defect_rate_pct": {
+      "상한": 1.5
+    }
+  },
+  "결측과이상": {
+    "hardness_n": "측정기 오류 시 999.0 으로 기록됨",
+    "friability_pct": "시험 누락 시 빈칸"
+  }
+}
