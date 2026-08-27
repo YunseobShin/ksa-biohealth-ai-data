@@ -21,6 +21,9 @@
 | `data/day6_image_index.csv` | - | 이미지 색인 | 6일차 |
 | `data/day6_process_runs.csv` | - | 공정 실행 기록 | 6일차 리포트 |
 | `data/day6_process_meta.json` | - | 공정 메타 정보 | 6일차 |
+| `data/day5_tablet_images.zip` | 5,000장 | 정제 외관 이미지 (128x128 jpg) | 5일차 CNN |
+| `data/day6_tablet_detect.zip` | 3,000장 | YOLO 학습용 검사대 이미지와 라벨 | 6일차 YOLO |
+| `data/day6_yolo_best.pt` | - | 미리 학습해 둔 YOLO 가중치 | 6일차 |
 
 ## 불러오는 법
 
@@ -33,6 +36,17 @@ print(df.shape)   # (5000, 15)
 ```
 
 Google Colab 에서 별도 준비 없이 위 두 줄로 바로 읽힙니다.
+
+**각 일차 실습 노트북의 맨 앞 「0-1. Colab 준비」 셀이 그날 필요한 파일을 알아서 받아 옵니다.**
+직접 내려받을 일은 없습니다.
+
+이미지 묶음(zip)은 이렇게 풉니다.
+
+```python
+import urllib.request, zipfile
+urllib.request.urlretrieve(BASE + "day5_tablet_images.zip", "day5_tablet_images.zip")
+zipfile.ZipFile("day5_tablet_images.zip").extractall(".")
+```
 
 ## 1일차 데이터 사전 (day1_batch_record.csv)
 
